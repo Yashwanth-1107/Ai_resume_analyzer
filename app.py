@@ -69,8 +69,8 @@ Job Description:
 """
 
     try:
-       response = client.chat.completions.create(
-    model="openai/gpt-oss-20b",
+        response = client.chat.completions.create(
+            model="openai/gpt-oss-20b",
             messages=[
                 {"role": "user", "content": prompt}
             ]
@@ -82,7 +82,4 @@ Job Description:
         st.write(result)
 
     except Exception as e:
-        st.error(f"Error: {e}")
-
-        #git rm --cached .streamlit/secrets.toml
-        #git reset --soft HEAD~1
+        st.error(f"
