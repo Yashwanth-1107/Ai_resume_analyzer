@@ -69,8 +69,8 @@ Job Description:
 """
 
     try:
-        response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+       response = client.chat.completions.create(
+    model="openai/gpt-oss-20b",
             messages=[
                 {"role": "user", "content": prompt}
             ]
